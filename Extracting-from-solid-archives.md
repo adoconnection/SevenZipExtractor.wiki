@@ -23,7 +23,7 @@ using (ArchiveFile archiveFile = new ArchiveFile(@"Archive.ARJ"))
 }
 ```
 
-or to pass callback into Extract method. This causes archiver to make only one enumeration of files, callback is called for every file to decide what to do: skip of extract.
+or to pass callback into Extract method. This causes archiver to make only one enumeration of files. Callback is called for every file to decide what to do: skip or extract.
 ```cs
 using (ArchiveFile archiveFile = new ArchiveFile(@"Archive.ARJ"))
 {
