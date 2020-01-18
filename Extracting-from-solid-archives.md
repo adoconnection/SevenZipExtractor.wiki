@@ -1,6 +1,6 @@
 https://en.wikipedia.org/wiki/Solid_compression
 
-Solid archives are great for better sompression but not good at working with individual files.
+Solid archives are great for better compression but not good at working with individual files.
 Basically, every time you need to extract single file, archiver has to go long way from beginning to this specific file.
 
 therefore this code is extremly inefficient
